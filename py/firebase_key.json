@@ -1,0 +1,13 @@
+// {
+//   "type": "service_account",
+//   "project_id": "test-backend-ce7ed",
+//   "private_key_id": "586aff03e08f2b974f7e2ee8ce2ecebf396f55e5",
+//   "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCN4vFXr1zs1dx+\nP06rQmzyECSyZm4ifhBbrJpOU0TRUQQAEAaCxuGknU+pO/vBEuerwnvDkWwEkXjP\n4HC1BDeZ5OwZz9wkSsoO7BebZCi0EbQSzBsMnCv2B3NAvbH1DMvWqPknkIphzYy5\n6FMEBZZ5kjtF8USh0mynVa5OTM3+Ii7hHQL/FNsoP4x7ARMBAIrBwCW+CPReebyr\nuPncV3QAEeB0vYm92ZJegQzAu9/dRVvbO2LO8oBI5FOzY1g7ublyF6/mTPwriyF8\nTMdle2/g6iJWoXmZxPGRijtrkeH2fhqAiFTdywBoDgPX4gmOGIEtasyuvSNTYiIo\nD2IJmGRLAgMBAAECggEAOuh5rh+bM6NZD7tmBJmoFNoZ+k2ntT9kuEMRr6pHvKXn\nxMTihyJeZZOAkvFaBV+9euTcsKYsVDs3jwsOkEEneof+dHsF2bWJbaec54GumpBt\nFI7UPiiK4fNW6Q65F1YQPVfbVg9fPNrz7e2kpdtSDbhmTpQsnAj63oCmxVCDB9r4\nGNcufv/IPunXRvtdWYbyCUPtwrM35Hgp/UyNTPQzPRsc6j6rl1+lKAZk+hh04CKv\nwUJjlCEnnjybT8LX+Ag4QavJL+tUEhFJgisa/K3NGXmVIvDGZJ12uPCf+mNVx4KJ\ns+Y8mF7Ig7Pvy4vm/gsLespW3Au8si/6fdtrKtpTAQKBgQDBXJnMLZMEu1vYWaKG\nw/lgXbTbWOvF8iGai4ALBhnrzLc79yO2+kQ9hjYnzLJPAAuIuSPq/EpTmX8Layd5\n4w+KiqFfKkt9V7ai7kdRzum+ghUSCxxAf2nKvF/6k04KE1D0+6KAcIXl4Nuoafhd\nofYDECVSUeiE0kZWdSWW/IZtAQKBgQC72YZi5m3UAp6wzl3L9VUlrNewhwqJniqV\nIXksUQfIxwuJLdz7iQSdWFPN3W3uXCyEeV453izoM6wJ0g1ws3upCCzQHlo+5dgL\nm2r9TYOnHNNMa29OvSD4n7PrPw8hd8aMv+KCNuxJ5mH7nkZz8nnHkpUtAKLNvrka\nkSbanWV1SwKBgH7Kl9b483Sg3sLpU9eG3hlAmP1UO5ZbBYnve5C++XRTkrtxfSvY\nw7KMNSq34RxIbUfEDzdhI+PZvSLhqssUBvbTnKlodIPGZm5ETOPqB//yEJr6ShZI\n9jgIee83dG7K58Uc1BvgrQxl++NdSY0sTMMJbU+jghLGR3Ud7/4nrIYBAoGACuOe\nJaeD4FFSj5820rbi+68cRbBeTQHtJ/3rv0TnNZ1MLuSItdAIg3J2US2vzKxtLDS4\n4JPfeIpeQ6d4ffr5hR/jMSFBS/oY3vtgZVST+CD0oq5rol3WRnNDg7SBFQiTat9I\nqxGx+sqvDV3saZY5tvbpTNWHmnOe2UpmvS94jScCgYByjDCR3MlGseuLMDxi6D5R\nrpz3ua7qidOdejGGJpd8CsyTVcIG77pDvb+lkxf4ww5sf8vl6GLOwUmOHsQfCPN9\nbysbweZ+FPGz+AXn2CWZBHIV50yqXB9s57hxv2xBVAzpms89GGyzIC3B3C6nJ/Y5\n7EhhS2iwYq4/kb2TsvoVKg==\n-----END PRIVATE KEY-----\n",
+//   "client_email": "firebase-adminsdk-fbsvc@test-backend-ce7ed.iam.gserviceaccount.com",
+//   "client_id": "106707711083565336043",
+//   "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+//   "token_uri": "https://oauth2.googleapis.com/token",
+//   "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+//   "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40test-backend-ce7ed.iam.gserviceaccount.com",
+//   "universe_domain": "googleapis.com"
+// }
